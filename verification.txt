@@ -1,0 +1,21 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+mathlib commit: c44e0c8ee63ca166450922a373c7409c5d26b00b
+
+$ lake build
+ℹ [1919/1920] Built FiniteType
+info: ././././FiniteType.lean:1161:0: 'SlidingIFS.finite_type_iff_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././FiniteType.lean:1162:0: 'SlidingIFS.irrational_attractor_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././FiniteType.lean:1163:0: 'SlidingIFS.attractor_neighbor_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././FiniteType.lean:1164:0: 'SlidingIFS.infinitely_many_segment_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
+
+$ lake env lean -E warning FiniteType.lean
+'SlidingIFS.finite_type_iff_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.irrational_attractor_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.attractor_neighbor_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlidingIFS.infinitely_many_segment_neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Both commands exited with status 0.
+
+SHA-256 of the checked source
+353bdde1e41d786d2545955c30bb63b6c17370c62ec142a7e434fa60ffacccbf  FiniteType.lean

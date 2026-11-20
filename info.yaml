@@ -1,0 +1,37 @@
+id: RC-000005
+title: "Phân loại hữu hạn kiểu của một họ IFS affine phẳng"
+type: theorem
+domain: dynamical_systems / iterated_function_systems
+author: "Dr.rer.nat Duymt và F-Group"
+created_at: "2026-11-15"
+
+claim: |
+  Với họ IFS bốn ánh xạ affine phẳng có β = −α/3,
+  tập phép lân cận của attractor hữu hạn khi và chỉ khi α hữu tỉ.
+  Khi α vô tỉ, có vô hạn phép lân cận đôi một khác nhau
+  mà mỗi giao tương ứng chứa một đoạn thẳng độ dài dương.
+
+method: "Lưới rời rạc cho tham số hữu tỉ và quỹ đạo đối xứng cho tham số vô tỉ"
+
+verification:
+  status: "PASSED_LEAN_GATE"
+  engine: "Lean 4.19.0"
+  mathlib_commit: "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+  theorem: "SlidingIFS.finite_type_iff_rational"
+  evidence: "verification.txt"
+  note: "Đã chạy lake build và kiểm tra trực tiếp trên môi trường cục bộ."
+
+limitations:
+  - "Phân loại áp dụng cho họ bốn ánh xạ với β = −α/3."
+  - "OSC và tính disk-like nằm ngoài phạm vi kết luận."
+
+challenge: |
+  Xác định các giá trị tham số thỏa OSC và các giá trị
+  cho attractor đồng phôi với đĩa đóng.
+
+tags:
+  - IFS
+  - affine_map
+  - finite_type
+  - Lean_verified
+  - RIS
